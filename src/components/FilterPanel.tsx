@@ -11,7 +11,7 @@ import type {
 import Icon from "./Icon";
 
 interface FilterPanelProps {
-  mode: "normal" | "fate";
+  mode: "normal" | "fate" | "group";
   filters: FoodFilters;
   onChange: (filters: FoodFilters) => void;
   onBack: () => void;
@@ -76,9 +76,13 @@ export default function FilterPanel({
           <Icon className="h-5 w-5" name="arrow-left" />
         </button>
         <span
-          className={`mode-pill ${mode === "fate" ? "mode-pill-fate" : ""}`}
+          className={`mode-pill ${mode === "fate" ? "mode-pill-fate" : ""} ${mode === "group" ? "mode-pill-group" : ""}`}
         >
-          {mode === "fate" ? "⚡ 命運模式" : "✨ 一般模式"}
+          {mode === "fate"
+            ? "⚡ 命運模式"
+            : mode === "group"
+              ? "👥 揪團條件"
+              : "✨ 一般模式"}
         </span>
         <span aria-hidden="true" className="h-11 w-11" />
       </div>
@@ -188,7 +192,11 @@ export default function FilterPanel({
       <div className="sticky bottom-0 -mx-2 mt-8 bg-gradient-to-t from-[#FFF8EC] via-[#FFF8EC] to-transparent px-2 pb-1 pt-6">
         <button className="primary-button w-full" onClick={onSubmit} type="button">
           <Icon className="h-5 w-5" name="sparkles" />
-          {mode === "fate" ? "讓命運決定" : "幫我決定"}
+          {mode === "fate"
+            ? "讓命運決定"
+            : mode === "group"
+              ? "建立揪團房間"
+              : "幫我決定"}
         </button>
       </div>
     </section>

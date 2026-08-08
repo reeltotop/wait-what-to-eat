@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { foods } from "@/data/foods";
 import {
   filterFoods,
@@ -272,6 +273,15 @@ export default function Home() {
                   </span>
                   <span aria-hidden="true" className="ml-auto text-lg">→</span>
                 </button>
+
+                <Link className="group-button w-full" href="/group/">
+                  <span className="group-button-icon" aria-hidden="true">👥</span>
+                  <span className="text-left">
+                    <strong>揪團決定</strong>
+                    <small>大家都嫌完，再一起抽一次。</small>
+                  </span>
+                  <span aria-hidden="true" className="ml-auto text-lg">→</span>
+                </Link>
               </div>
 
               <div className="mt-7 flex flex-wrap justify-center gap-x-4 gap-y-2 text-[11px] font-bold text-[#81786E]">
