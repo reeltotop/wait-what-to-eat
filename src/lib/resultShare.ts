@@ -37,3 +37,8 @@ export function getFoodResultUrl(food: Pick<Food, "name">): string {
 export function getFoodOgImageUrl(food: Pick<Food, "name">): string {
   return `${getSiteUrl()}/og/${getFoodResultId(food)}.png`;
 }
+
+export function getLineShareUrl(resultUrl: string, foodName: string): string {
+  const text = `我今天抽到${foodName}！不知道等一下吃什麼？換你來抽。`;
+  return `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(resultUrl)}&text=${encodeURIComponent(text)}`;
+}

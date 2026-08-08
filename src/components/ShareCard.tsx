@@ -70,7 +70,7 @@ export default function ShareCard({ food, isOpen, onClose }: ShareCardProps) {
         </div>
 
         <p className="mt-3 text-center text-xs font-bold leading-5 text-[#6A6259]">
-          Facebook 會分享公開結果頁，不會上傳瀏覽器暫存圖片。
+          LINE 會傳送公開結果頁與結果文字，不會上傳瀏覽器暫存圖片。
         </p>
 
         <div className="mt-4">

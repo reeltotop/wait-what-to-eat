@@ -250,32 +250,32 @@ button:focus-visible {
   box-shadow: 0 1px 0 #312e2a;
 }
 
-.facebook-share-button {
+.line-share-button {
   min-height: 3.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0.6rem;
-  border: 1px solid #1877f2;
+  border: 1px solid #06c755;
   border-radius: 1.15rem;
   padding: 0.8rem 1.1rem;
   color: #fff;
-  background: #1877f2;
-  box-shadow: 0 5px 0 #0f55b8;
+  background: #06c755;
+  box-shadow: 0 5px 0 #079640;
   font-size: 0.95rem;
   font-weight: 900;
   transition: transform 150ms ease, box-shadow 180ms ease, background 180ms ease;
 }
 
-.facebook-share-button:hover {
-  background: #2684fa;
+.line-share-button:hover {
+  background: #12d660;
   transform: translateY(-1px);
-  box-shadow: 0 7px 0 #0f55b8;
+  box-shadow: 0 7px 0 #079640;
 }
 
-.facebook-share-button:active {
+.line-share-button:active {
   transform: translateY(4px);
-  box-shadow: 0 1px 0 #0f55b8;
+  box-shadow: 0 1px 0 #079640;
 }
 
 .share-action-grid {
