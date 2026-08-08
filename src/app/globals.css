@@ -250,6 +250,44 @@ button:focus-visible {
   box-shadow: 0 1px 0 #312e2a;
 }
 
+.facebook-share-button {
+  min-height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border: 1px solid #1877f2;
+  border-radius: 1.15rem;
+  padding: 0.8rem 1.1rem;
+  color: #fff;
+  background: #1877f2;
+  box-shadow: 0 5px 0 #0f55b8;
+  font-size: 0.95rem;
+  font-weight: 900;
+  transition: transform 150ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.facebook-share-button:hover {
+  background: #2684fa;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 0 #0f55b8;
+}
+
+.facebook-share-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #0f55b8;
+}
+
+.share-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem;
+}
+
+.share-action-wide {
+  grid-column: 1 / -1;
+}
+
 .ghost-button {
   min-height: 3.15rem;
   border: 1px solid #e6dacb;
@@ -729,6 +767,15 @@ button:focus-visible {
   background: #fffaf2;
   box-shadow: 0 24px 70px rgba(35, 27, 20, 0.28);
   animation: result-pop 350ms cubic-bezier(0.2, 1.1, 0.3, 1) both;
+}
+
+.share-preview {
+  overflow: hidden;
+  aspect-ratio: 1200 / 630;
+  border: 2px solid rgba(49, 41, 34, 0.1);
+  border-radius: 1.25rem;
+  background: #fff8ec;
+  box-shadow: 0 16px 38px rgba(72, 43, 20, 0.16);
 }
 
 .toast-message {

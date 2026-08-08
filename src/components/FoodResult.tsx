@@ -1,5 +1,7 @@
 import type { Food } from "@/types/food";
+import { getFoodResultUrl } from "@/lib/resultShare";
 import Icon from "./Icon";
+import { FacebookShareButton } from "./ResultShareActions";
 
 interface FoodResultProps {
   food: Food;
@@ -49,6 +51,7 @@ export default function FoodResult({
   onHome,
 }: FoodResultProps) {
   const emoji = categoryEmoji[food.category[0]] ?? "🍽️";
+  const resultUrl = getFoodResultUrl(food);
 
   return (
     <section className="screen-enter flex min-h-full flex-col px-5 pb-6 pt-5 sm:px-7">
@@ -121,9 +124,11 @@ export default function FoodResult({
           </button>
         )}
 
+        <FacebookShareButton className="w-full" resultUrl={resultUrl} />
+
         <button className="secondary-button w-full" onClick={onShare} type="button">
           <Icon className="h-5 w-5" name="share" />
-          分享今天吃什麼
+          分享、複製結果連結
         </button>
 
         {!accepted && mode === "normal" && (

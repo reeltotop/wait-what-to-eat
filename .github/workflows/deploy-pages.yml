@@ -38,6 +38,7 @@ jobs:
         run: npm run build
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_SITE_URL: https://reeltotop.github.io/wait-what-to-eat
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
